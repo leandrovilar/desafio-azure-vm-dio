@@ -1,4 +1,3 @@
-```md id="w4j8pn"
 # Desafio DIO - Criando uma Máquina Virtual no Azure
 
 ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
