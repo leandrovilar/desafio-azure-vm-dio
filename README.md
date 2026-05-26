@@ -1,9 +1,9 @@
 ````md
 # Desafio DIO - Criando Máquinas Virtuais na Azure
 
-![Azure](https://img.shields.io/badge/Microsoft-Azure-0078D4?logo=microsoftazure&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Concluido-success)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-CONCLUIDO-success?style=for-the-badge)
 
 ---
 
